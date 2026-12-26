@@ -15,7 +15,7 @@
 ## Vision & planning
 
 - [README.md](README.md): Repository overview
-- Live intro: https://site-nine-rouge-68.vercel.app/start
+- Live intro: https://cohorts.algorithmacy.org/start
 - [docs/archive/PROPOSAL-evp-2026.md](docs/archive/PROPOSAL-evp-2026.md): Archived EVP proposal
 - [WORKPLAN.md](WORKPLAN.md): Tier status and locked decisions
 - [DEVPLAN.md](DEVPLAN.md): Production hardening checklist
@@ -25,7 +25,7 @@
 
 - [execution/marketing/FIREBASE.md](execution/marketing/FIREBASE.md): Firestore schema and auth
 - [execution/marketing/DEPLOY.md](execution/marketing/DEPLOY.md): Vercel deploy
-- Live site: https://site-nine-rouge-68.vercel.app
+- Live site: https://cohorts.algorithmacy.org
 - Site discovery: `/robots.txt`, `/sitemap.xml`, `/llms.txt`, `/manifest.webmanifest`
 
 ## Curriculum

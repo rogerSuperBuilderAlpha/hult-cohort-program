@@ -9,7 +9,7 @@ Read [AGENTS.md](../../AGENTS.md) for the full task routing table and Firestore 
 
 **North star:** Next.js cohort platform on Vercel + Firebase. Submissions = GitHub PRs. Phase 1 = written GitHub review + optional public `Vote: up` (abstain OK). Site shows personal status only — staff CLI tallies winners.
 
-**Live:** https://site-nine-rouge-68.vercel.app · **Code:** `execution/marketing/site/`
+**Live:** https://cohorts.algorithmacy.org · **Code:** `execution/marketing/site/`
 
 ## Quick map
 

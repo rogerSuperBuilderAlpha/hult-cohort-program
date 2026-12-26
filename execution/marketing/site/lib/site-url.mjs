@@ -1,6 +1,6 @@
 /** Canonical public site URL (no trailing slash). Shared by mailer scripts and site-config. */
 
-const FALLBACK_SITE_URL = 'https://site-nine-rouge-68.vercel.app';
+const FALLBACK_SITE_URL = 'https://cohorts.algorithmacy.org';
 
 let warnedFallback = false;
 

@@ -2,7 +2,7 @@
 
 Copy everything below the line into **Claude in Chrome** (or paste phase-by-phase). This walks the full cohort platform flow using the **Roger Hunt** test identity.
 
-**Live site:** https://site-nine-rouge-68.vercel.app  
+**Live site:** https://cohorts.algorithmacy.org  
 **GitHub account:** `rogersuperbuilderalpha` (Roger Hunt)  
 **Cohort repo:** https://github.com/rogerSuperBuilderAlpha/hult-cohort-program  
 **Take-home repo:** https://github.com/rogerSuperBuilderAlpha/admissions-task-board-fall26  
@@ -50,7 +50,7 @@ node scripts/delete-user.mjs --handle=rogersuperbuilderalpha --uid=<uid> --confi
 You are QA-testing the Hult Cohort platform end-to-end in Chrome. Work carefully, one phase at a time. After each phase, report PASS/FAIL and what you observed. Stop and ask me if GitHub OAuth or a staff CLI step blocks you.
 
 Constants:
-- SITE=https://site-nine-rouge-68.vercel.app
+- SITE=https://cohorts.algorithmacy.org
 - HANDLE=rogersuperbuilderalpha
 - REPO=rogerSuperBuilderAlpha/hult-cohort-program
 - TAKE_HOME=rogerSuperBuilderAlpha/admissions-task-board-fall26
@@ -135,7 +135,7 @@ If webhook missed: ask staff to run `node scripts/reconcile-submissions.mjs`
 
 1. Open SITE/program/phase-1-project-1.
 2. PR title: `[Project 1] Submission — rogersuperbuilderalpha`
-3. PR body MUST include: `Production URL: https://site-nine-rouge-68.vercel.app`
+3. PR body MUST include: `Production URL: https://cohorts.algorithmacy.org`
 4. STOP: confirm PR with staff before merge.
 5. Merge PR, refresh project page.
 6. PASS if: **Submission PR merged** + **deploy** link matches Production URL.

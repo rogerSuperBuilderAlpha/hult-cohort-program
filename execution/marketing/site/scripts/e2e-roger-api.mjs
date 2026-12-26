@@ -9,7 +9,7 @@ import { initializeApp, cert, getApps } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const SITE = 'https://site-nine-rouge-68.vercel.app';
+const SITE = 'https://cohorts.algorithmacy.org';
 const API_KEY = process.env.NEXT_PUBLIC_FIREBASE_API_KEY?.trim();
 if (!API_KEY) {
   throw new Error('Set NEXT_PUBLIC_FIREBASE_API_KEY (e.g. from .env.local) before running this script.');

@@ -1,6 +1,6 @@
 import { PITCHRISE_URL } from '@/content/pitchrise';
 
-const FALLBACK_SITE_URL = 'https://site-nine-rouge-68.vercel.app';
+const FALLBACK_SITE_URL = 'https://cohorts.algorithmacy.org';
 
 /** Production origin for canonical, Open Graph, sitemap, and robots URLs. */
 export const CANONICAL_SITE_ORIGIN = 'https://cohorts.algorithmacy.org';

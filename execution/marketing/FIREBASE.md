@@ -209,7 +209,7 @@ Full rules file: [firebase/firestore.rules](firebase/firestore.rules).
 |---------|-------|
 | **Homepage URL** (GitHub OAuth app) | `https://hult-cohort.vercel.app` |
 | **Authorization callback URL** | `https://hult-cohorts.firebaseapp.com/__/auth/handler` |
-| **Firebase authorized domain** | `hult-cohort.vercel.app` (+ legacy `site-nine-rouge-68.vercel.app` if needed) |
+| **Firebase authorized domain** | `cohorts.algorithmacy.org` (+ `hult-cohort.vercel.app` if needed) |
 
 ---
 

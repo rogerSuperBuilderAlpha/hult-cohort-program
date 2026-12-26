@@ -1,6 +1,6 @@
 /* TEAM */
 Program: Hult Cohort Developer Program
-Site: https://site-nine-rouge-68.vercel.app
+Site: https://cohorts.algorithmacy.org
 GitHub: https://github.com/rogerSuperBuilderAlpha/hult-cohort-program
 Repository: open source (MIT)
 

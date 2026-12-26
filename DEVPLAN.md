@@ -2,7 +2,7 @@
 
 **Goal:** Anyone you send the link to can apply, get the take-home, enroll, submit PRs, review peers, and vote — without dead ends or security holes. Staff workflows stay backend-only (no admin UI).
 
-**Live today:** https://site-nine-rouge-68.vercel.app (Vercel project `hult-cohort`; alias https://hult-cohort.vercel.app when linked) · Firestore (`hult-cohorts`) · cohort repo `hult-cohort-program`
+**Live today:** https://cohorts.algorithmacy.org (Vercel project `hult-cohort`; alias https://hult-cohort.vercel.app when linked) · Firestore (`hult-cohorts`) · cohort repo `hult-cohort-program`
 
 ---
 

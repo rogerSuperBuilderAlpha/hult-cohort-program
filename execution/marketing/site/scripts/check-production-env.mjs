@@ -76,7 +76,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
 if (siteUrl) {
   console.log(`\nCanonical URL: ${siteUrl.replace(/\/$/, '')}`);
 } else {
-  console.log('\nCanonical URL: (unset — falls back to VERCEL_URL or site-nine-rouge-68.vercel.app)');
+  console.log('\nCanonical URL: (unset — falls back to VERCEL_URL or cohorts.algorithmacy.org)');
 }
 
 const ok = publicOk && adminOk && serverOk && forbiddenOk;

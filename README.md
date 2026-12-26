@@ -13,7 +13,7 @@ Participants in the cohort complete eight tracked deliverables on GitHub: peer r
 
 ## Start here
 
-- **Live site:** https://site-nine-rouge-68.vercel.app/start — visual intro for newcomers
+- **Live site:** https://cohorts.algorithmacy.org/start — visual intro for newcomers
 - **[execution/marketing/site/content/program.ts](execution/marketing/site/content/program.ts)** — project copy (source of truth for weeks)
 - **[AGENTS.md](AGENTS.md)** — map for AI agents and contributors
 - **[WORKPLAN.md](WORKPLAN.md)** · **[DEVPLAN.md](DEVPLAN.md)** — launch status and production checklist
@@ -71,7 +71,7 @@ execution/                   Launch-ready artifacts (legal drafts, templates, ad
 
 **AI agents:** read [AGENTS.md](AGENTS.md) first.
 
-Live demo: [site-nine-rouge-68.vercel.app](https://site-nine-rouge-68.vercel.app) (requires Firebase env on deploy).
+Live demo: [cohorts.algorithmacy.org](https://cohorts.algorithmacy.org) (requires Firebase env on deploy).
 
 ## Open source
 

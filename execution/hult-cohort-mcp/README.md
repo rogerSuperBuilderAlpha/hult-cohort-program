@@ -1,6 +1,6 @@
 # Hult Cohort MCP Server
 
-[MCP](https://modelcontextprotocol.io) server so students and agents can **apply**, **check progress**, and **prepare peer review issues** from Cursor, Claude Desktop, or any MCP client — using the same APIs as [the cohort website](https://site-nine-rouge-68.vercel.app).
+[MCP](https://modelcontextprotocol.io) server so students and agents can **apply**, **check progress**, and **prepare peer review issues** from Cursor, Claude Desktop, or any MCP client — using the same APIs as [the cohort website](https://cohorts.algorithmacy.org).
 
 **Reviews and upvotes are GitHub-native.** File a GitHub issue `Review by @{you}: @{peer}` (optional `Vote: up` in the body). The site discovers it on refresh — there is no platform POST to save reviews or cast private votes.
 
@@ -33,7 +33,7 @@ npm run build
 
 ### 2. Sign in on the website
 
-Open https://site-nine-rouge-68.vercel.app/apply → **Sign in with GitHub**.
+Open https://cohorts.algorithmacy.org/apply → **Sign in with GitHub**.
 
 ### 3. Copy your Firebase ID token
 
@@ -54,7 +54,7 @@ Merge into `.cursor/mcp.json` (project) or Cursor Settings → MCP:
       "command": "node",
       "args": ["/Users/YOU/HULT/execution/hult-cohort-mcp/dist/index.js"],
       "env": {
-        "HULT_API_BASE_URL": "https://site-nine-rouge-68.vercel.app",
+        "HULT_API_BASE_URL": "https://cohorts.algorithmacy.org",
         "HULT_ID_TOKEN": "eyJ..."
       }
     }
@@ -75,7 +75,7 @@ Ask your agent:
 | Variable | Required | Default |
 |----------|----------|---------|
 | `HULT_ID_TOKEN` | For auth tools | — |
-| `HULT_API_BASE_URL` | No | `https://site-nine-rouge-68.vercel.app` |
+| `HULT_API_BASE_URL` | No | `https://cohorts.algorithmacy.org` |
 
 ## Peer review flow (same as the website)
 

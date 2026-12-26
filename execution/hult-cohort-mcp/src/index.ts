@@ -6,7 +6,7 @@ import { ApiError, HultApiClient } from './api-client.js';
 import { newReviewIssueUrl } from './review-issue.js';
 
 const DEFAULT_BASE_URL =
-  process.env.HULT_API_BASE_URL?.trim() || 'https://site-nine-rouge-68.vercel.app';
+  process.env.HULT_API_BASE_URL?.trim() || 'https://cohorts.algorithmacy.org';
 
 const client = new HultApiClient({
   baseUrl: DEFAULT_BASE_URL,

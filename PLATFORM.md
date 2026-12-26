@@ -4,7 +4,7 @@
 
 **Backend:** **Firebase** (identity + roster + outcomes) + **GitHub** (contest truth). See [execution/marketing/FIREBASE.md](execution/marketing/FIREBASE.md) and [governance/winner-selection.md](governance/winner-selection.md).
 
-**Live:** https://site-nine-rouge-68.vercel.app · Code: `execution/marketing/site/`
+**Live:** https://cohorts.algorithmacy.org · Code: `execution/marketing/site/`
 
 ---
 

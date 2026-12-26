@@ -1,7 +1,7 @@
 # Hult incorporation handoff packet
 
 **Audience:** Hult reviewers evaluating whether to incorporate the Summer Pilot cohort platform.  
-**Live site:** https://site-nine-rouge-68.vercel.app (Vercel project `hult-cohort`)  
+**Live site:** https://cohorts.algorithmacy.org (Vercel project `hult-cohort`)  
 **Code:** `execution/marketing/site/` · **Firebase:** `hult-cohorts` · **Cohort id:** `summer26`
 
 **Canonical product rules:** [content/program.ts](../marketing/site/content/program.ts) · [governance/winner-selection.md](../../governance/winner-selection.md) · root [AGENTS.md](../../AGENTS.md)
